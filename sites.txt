@@ -1,0 +1,6 @@
+https://www.google.com
+https://github.com
+https://www.wikipedia.org
+https://www.python.org
+https://www.microsoft.com
+https://nonexistent-test.invalid
