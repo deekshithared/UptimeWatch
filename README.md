@@ -38,3 +38,6 @@ Edit sites.txt to change the websites being monitored.
 Learning Outcomes
 
 Learned Git version control, HTTP requests, error handling and basic DevOps monitoring.
+## Program Output
+
+![UptimeWatch Output](output.png)
