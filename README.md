@@ -1,2 +1,40 @@
-# UptimeWatch
-Website Uptime Monitor using Python - SkillMe DevOps Internship Week 1
+UptimeWatch
+
+Website Uptime Monitor — SkillMe DevOps Internship Week 1.
+
+Project Overview
+
+UptimeWatch is a Python tool that checks website availability and measures response times.
+
+Features
+
+- Monitors multiple websites
+- Displays UP or DOWN status
+- Displays HTTP status codes
+- Measures response time in milliseconds
+- Handles connection errors and timeouts
+- Returns exit code 1 when any website check fails
+
+Technologies Used
+
+- Python
+- Requests library
+- Git
+- GitHub
+- VS Code
+
+How to Run
+
+Install the required library:
+
+"python -m pip install requests"
+
+Run the program:
+
+"python check.py"
+
+Edit sites.txt to change the websites being monitored.
+
+Learning Outcomes
+
+Learned Git version control, HTTP requests, error handling and basic DevOps monitoring.
