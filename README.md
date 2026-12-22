@@ -41,5 +41,5 @@ Learned Git version control, HTTP requests, error handling and basic DevOps moni
 ## Program Output
 
 ![UptimeWatch Output](output.png)
-<img width="1005" height="761" alt="docker-succes" src="https://github.com/user-attachments/assets/41678f60-4a3b-4ec4-b414-a58707978e05" />
+
 
