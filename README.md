@@ -41,3 +41,7 @@ Learned Git version control, HTTP requests, error handling and basic DevOps moni
 ## Program Output
 
 ![UptimeWatch Output](output.png)
+
+## Week 2 – Docker Output
+
+![UptimeWatch Week 2 Output](UptimeWatch-Week2.png)
