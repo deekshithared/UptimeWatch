@@ -19,7 +19,7 @@ Technologies Used
 
 - Python
 - Requests library
-- Git
+-git add README.md
 - GitHub
 - VS Code
 
@@ -41,5 +41,3 @@ Learned Git version control, HTTP requests, error handling and basic DevOps moni
 ## Program Output
 
 ![UptimeWatch Output](output.png)
-
-
