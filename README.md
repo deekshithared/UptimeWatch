@@ -45,3 +45,10 @@ Learned Git version control, HTTP requests, error handling and basic DevOps moni
 ## Week 2 – Docker Output
 
 ![UptimeWatch Week 2 Output](UptimeWatch-Week2.png)
+## Week 3 Project Screenshots
+
+### 1. GitHub Actions - Tests Success
+![Week 3 Tests](UptimeWatch-Week3-Tests-Success.png)
+
+### 2. Scheduled Monitor Success
+![Scheduled Monitor](UptimeWatch-Week3-Scheduled-Monitor-Success.png)
