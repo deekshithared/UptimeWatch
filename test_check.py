@@ -1,6 +1,6 @@
 import json
-import pytest
 from unittest.mock import Mock
+
 import check
 
 

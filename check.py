@@ -1,9 +1,10 @@
-import requests
-import time
-import sys
-import os
 import json
+import os
+import sys
+import time
 from datetime import datetime
+
+import requests
 
 
 def check_site(url):
@@ -81,7 +82,7 @@ def main():
         print(
             f"{result['site']:40} "
             f"{result['status']:8} "
-            f"{str(result['code']):8} "
+            f"{result['code']!s:8} "
             f"{result['time_ms']:.2f}"
         )
 
