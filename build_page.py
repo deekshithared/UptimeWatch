@@ -1,7 +1,7 @@
+import html
 import json
 import os
-import html
-from datetime import datetime, timezone, timedelta
+from datetime import UTC, datetime, timedelta
 
 HISTORY_FILE = "results/history.json"
 OUTPUT_DIR = "site"
@@ -14,16 +14,16 @@ def build_page():
 
     websites = {}
 
-    now = datetime.now(timezone.utc)
+    now = datetime.now(UTC)
     last_24_hours = now - timedelta(hours=24)
 
     for record in history:
         timestamp = datetime.fromisoformat(
-            record["time"].replace("Z", "+00:00")
+            record["time"]
         )
 
         if timestamp.tzinfo is None:
-            timestamp = timestamp.replace(tzinfo=timezone.utc)
+            timestamp = timestamp.replace(tzinfo=UTC)
 
         for result in record.get("results", []):
             site = result["site"]
