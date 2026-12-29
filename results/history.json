@@ -920,5 +920,70 @@
                 "time_ms": 614.32
             }
         ]
+    },
+    {
+        "time": "2026-12-29T12:03:56.970684",
+        "results": [
+            {
+                "site": "https://www.google.com",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 101.25
+            },
+            {
+                "site": "https://github.com",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 146.61
+            },
+            {
+                "site": "https://www.wikipedia.org",
+                "status": "DOWN",
+                "code": 403,
+                "time_ms": 78.54
+            },
+            {
+                "site": "https://www.python.org",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 64.63
+            },
+            {
+                "site": "https://www.microsoft.com",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 84.11
+            },
+            {
+                "site": "https://nonexistent-test.invalid",
+                "status": "DOWN",
+                "code": "N/A",
+                "time_ms": 4.32
+            },
+            {
+                "site": "https://www.google.com",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 101.14
+            },
+            {
+                "site": "https://github.com",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 145.22
+            },
+            {
+                "site": "https://www.python.org",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 42.54
+            },
+            {
+                "site": "https://www.microsoft.com",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 118.39
+            }
+        ]
     }
 ]
