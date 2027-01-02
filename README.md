@@ -71,3 +71,12 @@ Learned Git version control, HTTP requests, error handling and basic DevOps moni
 
 ## 6. GitHub Repository
 ![GitHub Repository](screenshots/06-github-repository.png)
+## Project Architecture
+
+```mermaid
+flowchart TD
+    A[GitHub Actions Scheduler] --> B[Website Checker - check.py]
+    B --> C[Save Results - history.json]
+    C --> D[Build Status Page - build_page.py]
+    D --> E[GitHub Pages Website]
+    B --> F[Discord Downtime Alert]
