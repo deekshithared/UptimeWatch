@@ -1895,5 +1895,46 @@
                 "time_ms": 133.3
             }
         ]
+    },
+    {
+        "time": "2027-01-02T16:47:38.628701",
+        "results": [
+            {
+                "site": "https://www.google.com",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 119.95
+            },
+            {
+                "site": "https://github.com",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 166.6
+            },
+            {
+                "site": "https://www.wikipedia.org",
+                "status": "DOWN",
+                "code": 403,
+                "time_ms": 91.56
+            },
+            {
+                "site": "https://www.python.org",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 59.26
+            },
+            {
+                "site": "https://www.microsoft.com",
+                "status": "UP",
+                "code": 200,
+                "time_ms": 313.94
+            },
+            {
+                "site": "https://nonexistent-test.invalid",
+                "status": "DOWN",
+                "code": "N/A",
+                "time_ms": 8.18
+            }
+        ]
     }
 ]
