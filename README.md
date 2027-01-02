@@ -80,3 +80,7 @@ flowchart TD
     C --> D[Build Status Page - build_page.py]
     D --> E[GitHub Pages Website]
     B --> F[Discord Downtime Alert]
+    ## Live Status Page
+
+Visit our live website:
+https://deekshithared.github.io/UptimeWatch/
