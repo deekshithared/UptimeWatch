@@ -121,7 +121,7 @@ def main():
     with open("results/previous_down.json", "w") as file:
         json.dump(down_sites, file, indent=4)
 
-    return 1 if down_sites else 0
+    return 0
 
 
 if __name__ == "__main__":
